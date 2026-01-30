@@ -1,1 +1,0 @@
-chrome-extension://gchcfdihakkhjgfmokemfeembfokkajj/js/integrations/google-sheets.integration.js
